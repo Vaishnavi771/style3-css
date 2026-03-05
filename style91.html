@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Combinators Pseudo Classes</title>
+
+<style>
+.div1 p{
+    color: red;
+}
+
+.div2 > p{
+    color: blue;
+}
+
+.p1 + h2{
+    color: green;
+}
+
+.div4 ~ p{
+    background-color: yellow;
+}
+
+.img1{
+    opacity: 0.5;
+    width:200px;
+}
+.img2:hover{
+    opacity: 1;
+}
+
+a:hover{
+    color: red;
+}
+
+a:visited{
+    color: purple;
+}
+input:focus{
+    border:3px solid green;
+}
+
+ul li:first-child{
+    color: blue;
+    font-weight: bold;
+}
+
+#btn1{
+    background-color: red;
+}
+
+.btn2{
+    background-color: green;
+}
+
+button{
+    background-color: orange;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CSS Tasks</h1>
+
+
+<h3>html learner</h3>
+<div class="div1">
+<p>This is paragraph 1</p>
+<p>This is paragraph 2</p>
+<p>This is paragraph 3</p>
+</div>
+<h3>html learner</h3>
+<div class="div2">
+<p>Direct child paragraph</p>
+<div>
+<p>Not direct child paragraph</p>
+</div>
+</div>
+
+<div class="div2">
+<p>Another direct paragraph</p>
+</div>
+
+<h3>html learner</h3>
+<p class="p1">This is a paragraph</p>
+<h2>First heading</h2>
+<h2>Second heading</h2>
+<h3>html learner</h3>
+<div class="div4">This is a div</div>
+<p>Paragraph 1</p>
+<p>Paragraph 2</p>
+<p>Paragraph 3</p>
+
+<h3>html learner</h3>
+<img class="img1" src="https://imgeng.jagran.com/images/2023/aug/kohli-15years1692335989909.jpg">
+<h3>Task 6</h3>
+<img class="img2" src="https://imgeng.jagran.com/images/2023/aug/kohli-15years1692335989909.jpg">
+<img class="img2" src="https://imgeng.jagran.com/images/2023/aug/kohli-15years1692335989909.jpg"
+<h3>Task 7</h3>
+<a href="https://www.google.com">Visit Google</a>
+<h3>html learner</h3>
+<br><br>
+<input type="text" placeholder="Click here">
+
+<h3>html learner</h3>
+<ul>
+<li>Item 1</li>
+<li>Item 2</li>
+<li>Item 3</li>
+<li>Item 4</li>
+<li>Item 5</li>
+</ul>
+<h3>html learner</h3>
+<button id="btn1">Button 1</button>
+<button class="btn2">Button 2</button>
+<button>Button 3</button>
+
+</body>
+</html>
